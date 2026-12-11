@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d20">
+<title>MUNDO PLAY 4</title>
+<style>
+:root{--bg:#080c1d;--panel:#111832;--panel2:#172144;--line:rgba(160,180,255,.16);--blue:#4d8dff;--purple:#9b72ff;--cyan:#55d9f2;--white:#f4f6ff;--muted:#aab4d2;--good:#54d6a0;--gold:#ffd477;--shadow:0 22px 70px rgba(0,0,0,.35)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#192657 0,transparent 38%),radial-gradient(ellipse at 90% 15%,#301c60 0,transparent 32%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;min-height:100vh}button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}.hidden{display:none!important}.app{max-width:1250px;margin:auto;padding:22px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.08em}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;box-shadow:0 8px 30px #6958ff55;font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.22em;font-weight:700}.top-actions{display:flex;gap:9px;align-items:center}.pill{background:#ffffff0c;border:1px solid var(--line);padding:9px 13px;border-radius:99px;color:var(--muted);font-size:13px}.hero{position:relative;overflow:hidden;padding:clamp(25px,5vw,54px);border:1px solid var(--line);border-radius:30px;background:linear-gradient(120deg,#172858eF,#25194beF);box-shadow:var(--shadow);min-height:300px}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}.hero:before{width:310px;height:310px;right:6%;top:-110px;background:radial-gradient(circle,#6e8dff55,transparent 68%)}.hero:after{width:250px;height:250px;right:20%;bottom:-170px;background:radial-gradient(circle,#b06cff44,transparent 68%)}.hero-content{position:relative;z-index:1;max-width:650px}.eyebrow{color:#aebdff;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.02;margin:15px 0 12px;letter-spacing:-.045em}.gradient{background:linear-gradient(90deg,#fff,#9cc6ff 50%,#c6a7ff);-webkit-background-clip:text;background-clip:text;color:transparent}.sub{color:#c2cbe5;line-height:1.65;max-width:570px}.btn{padding:12px 18px;border-radius:13px;font-weight:800;background:linear-gradient(110deg,var(--blue),var(--purple));box-shadow:0 9px 24px #655bff38;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.secondary{background:#ffffff0c;border:1px solid var(--line);box-shadow:none}.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--muted)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:28px 0 14px}.section-head h2{margin:0;font-size:21px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:linear-gradient(145deg,#151e3b,#10172d);border:1px solid var(--line);border-radius:20px;padding:19px;min-height:145px;position:relative;overflow:hidden;transition:.2s}.card.clickable{cursor:pointer}.card.clickable:hover{transform:translateY(-4px);border-color:#8b8bff88;box-shadow:0 15px 35px #0003}.card-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,#4d8dff33,#a16cff33);border:1px solid #ffffff16;margin-bottom:14px}.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.card .tag{position:absolute;right:14px;top:14px;font-size:10px;color:#b8c7ff;background:#ffffff0c;border:1px solid var(--line);padding:5px 8px;border-radius:99px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{background:#ffffff08;border:1px solid var(--line);padding:15px;border-radius:16px}.stat strong{font-size:22px;display:block}.stat span{font-size:11px;color:var(--muted)}.layout{display:grid;grid-template-columns:230px 1fr;gap:18px}.sidebar{background:#0d142b;border:1px solid var(--line);border-radius:20px;padding:12px;height:max-content;position:sticky;top:14px}.navbtn{width:100%;display:flex;align-items:center;gap:11px;padding:12px;border-radius:12px;background:transparent;text-align:left;color:var(--muted);margin:3px 0}.navbtn.active,.navbtn:hover{background:#ffffff10;color:white}.content{min-width:0}.panel{background:#111832;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.panel h2{margin-top:0}.muted{color:var(--muted)}.field{display:flex;flex-direction:column;gap:8px;margin:14px 0}.field label{font-size:13px;color:#c7d0ea;font-weight:700}.field input{width:100%;background:#090f24;border:1px solid var(--line);border-radius:12px;padding:13px;color:white;outline:none}.field input:focus{border-color:var(--blue)}.avatar-preview{width:125px;height:125px;border-radius:30px;display:grid;place-items:center;font-size:65px;background:linear-gradient(135deg,#274a8e,#5c3a9e);border:2px solid #a8b7ff55;margin:0 auto 12px;box-shadow:0 15px 35px #4e65ff33}.choices{display:flex;gap:8px;flex-wrap:wrap}.choice{padding:10px 12px;background:#ffffff0a;border:1px solid var(--line);border-radius:12px}.choice.selected{border-color:#8d83ff;background:#8175ff25}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.quiz-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}.progress{height:8px;background:#ffffff12;border-radius:99px;overflow:hidden;margin:16px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));width:0;transition:.3s}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.answer{background:#ffffff09;border:1px solid var(--line);padding:15px;border-radius:13px;text-align:left}.answer:hover{border-color:#8c8cff}.answer.correct{border-color:var(--good);background:#54d6a018}.answer.wrong{border-color:#ff7272;background:#ff727218}.feedback{margin-top:14px;padding:13px;border-radius:12px;background:#ffffff0b;color:#dbe3ff;line-height:1.5}.mini-board{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;max-width:430px;margin:18px auto}.memory-tile{aspect-ratio:1;background:linear-gradient(145deg,#243b70,#36255f);border:1px solid #a8b4ff33;border-radius:14px;font-size:27px}.memory-tile.flipped{background:#ffffff12}.memory-tile.matched{background:#54d6a022;border-color:#54d6a0}.big-number{font-size:48px;font-weight:900;text-align:center;margin:22px}.word-slots{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px}.word-slots span{width:38px;height:44px;border-bottom:2px solid #a5b8ff;display:grid;place-items:center;font-size:22px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#202d52;border:1px solid #9baaff55;padding:12px 18px;border-radius:13px;box-shadow:var(--shadow);z-index:10}.small{font-size:12px}.footer{text-align:center;color:#7180a6;font-size:11px;padding:30px 0 10px}.category{min-height:125px}.category .card-icon{margin-bottom:9px}.modal-back{position:fixed;inset:0;background:#030611c9;display:grid;place-items:center;padding:18px;z-index:20}.modal{width:min(560px,100%);max-height:90vh;overflow:auto;background:#121b38;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:#ffffff12;border:1px solid var(--line);border-radius:10px;padding:8px 11px}.store-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.store-item:last-child{border:0}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;gap:5px}.navbtn{width:auto;white-space:nowrap}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.app{padding:13px}.hero{border-radius:22px}.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:14px;min-height:135px}.card h3{font-size:14px}.card p{font-size:11px}.answers,.two{grid-template-columns:1fr}.panel{padding:16px}.topbar{align-items:flex-start}.pill.hide-mobile{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">✦</div><div>MUNDO PLAY <small>UNIVERSE 4.0</small></div></div>
+    <div class="top-actions"><span class="pill hide-mobile" id="topLevel">Nível 1</span><span class="pill" id="topCoins">◈ 0 PC</span></div>
+  </header>
+
+  <main id="welcome" class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">SEU UNIVERSO COMEÇA AQUI</div>
+      <h1>Entre em um novo<br><span class="gradient">nível de diversão.</span></h1>
+      <p class="sub">Explore desafios, descubra jogos, conquiste recompensas e construa sua própria jornada no Mundo Play 4.</p>
+      <div class="hero-buttons"><button class="btn" onclick="startSetup()">Começar minha jornada ↗</button><button class="btn secondary" onclick="showAbout()">Conhecer o universo</button></div>
+    </div>
+  </main>
+
+  <section id="setup" class="panel hidden" style="max-width:720px;margin:20px auto">
+    <div class="eyebrow">PRIMEIRO ACESSO · PERSONALIZAÇÃO</div><h2>Vamos criar sua identidade.</h2><p class="muted">Escolha como você quer aparecer no Mundo Play 4. Você poderá mudar isso depois.</p>
+    <div class="two">
+      <div>
+        <div class="avatar-preview" id="avatarPreview">🧑‍🚀</div>
+        <div class="field"><label>Seu nome ou apelido</label><input id="playerName" maxlength="18" placeholder="Como quer ser chamado?"></div>
+        <div class="field"><label>Escolha seu personagem</label><div class="choices" id="avatarChoices">
+          <button class="choice selected" data-avatar="🧑‍🚀">🧑‍🚀</button><button class="choice" data-avatar="🧑‍🎤">🧑‍🎤</button><button class="choice" data-avatar="🧑‍💻">🧑‍💻</button><button class="choice" data-avatar="🦊">🦊</button><button class="choice" data-avatar="🐼">🐼</button><button class="choice" data-avatar="🐸">🐸</button>
+        </div></div>
+      </div>
+      <div>
+        <div class="field"><label>Estilo de roupa</label><div class="choices" id="outfitChoices">
+          <button class="choice selected" data-outfit="🚀 Explorador">🚀 Explorador</button><button class="choice" data-outfit="🎧 Urbano">🎧 Urbano</button><button class="choice" data-outfit="✨ Clássico">✨ Clássico</button><button class="choice" data-outfit="🌌 Cósmico">🌌 Cósmico</button>
+        </div></div>
+        <div class="field"><label>Cor favorita</label><div class="choices" id="colorChoices">
+          <button class="choice selected" data-color="blue" style="background:#315da8">Azul</button><button class="choice" data-color="purple" style="background:#6844a6">Roxo</button><button class="choice" data-color="cyan" style="background:#167d91">Ciano</button>
+        </div></div>
+        <p class="small muted">Sua escolha será salva neste aparelho automaticamente.</p>
+      </div>
+    </div>
+    <button class="btn" style="width:100%;margin-top:12px" onclick="finishSetup()">Criar meu perfil e entrar →</button>
+  </section>
+
+  <div id="dashboard" class="hidden">
+    <div class="layout">
+      <nav class="sidebar">
+        <button class="navbtn active" data-page="home" onclick="navigate('home')">⌂ <span>Início</span></button>
+        <button class="navbtn" data-page="quiz" onclick="navigate('quiz')">✦ <span>Quiz infinito</span></button>
+        <button class="navbtn" data-page="games" onclick="navigate('games')">▦ <span>Mini games</span></button>
+        <button class="navbtn" data-page="adventure" onclick="navigate('adventure')">◈ <span>Aventuras</span></button>
+        <button class="navbtn" data-page="missions" onclick="navigate('missions')">⚑ <span>Missões</span></button>
+        <button class="navbtn" data-page="store" onclick="navigate('store')">◇ <span>Loja</span></button>
+        <button class="navbtn" data-page="profile" onclick="navigate('profile')">◎ <span>Meu perfil</span></button>
+      </nav>
+      <div class="content">
+        <section id="page-home">
+          <div class="hero" style="min-height:235px;padding:30px">
+            <div class="hero-content"><div class="eyebrow">BEM-VINDO AO SEU UNIVERSO</div><h1 style="font-size:clamp(30px,5vw,46px)">Olá, <span class="gradient" id="helloName">Jogador</span>!</h1><p class="sub">Sua próxima aventura está esperando. O que vamos explorar hoje?</p><div class="hero-buttons"><button class="btn" onclick="navigate('quiz')">Jogar quiz ↗</button><button class="btn secondary" onclick="navigate('games')">Ver mini games</button></div></div>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong id="statLevel">1</strong><span>NÍVEL</span></div><div class="stat"><strong id="statXP">0</strong><span>XP TOTAL</span></div><div class="stat"><strong id="statCoins">0</strong><span>PLAYCOINS</span></div><div class="stat"><strong id="statWins">0</strong><span>ACERTOS NO QUIZ</span></div>
+          </div>
+          <div class="section-head"><div><h2>Explore o Mundo Play</h2><p>Escolha sua próxima experiência.</p></div></div>
+          <div class="grid">
+            <div class="card clickable" onclick="navigate('quiz')"><div class="card-icon">✦</div><h3>Quiz infinito</h3><p>Novas rodadas, categorias e níveis.</p></div>
+            <div class="card clickable" onclick="navigate('games')"><div class="card-icon">▦</div><h3>Mini games</h3><p>Desafios de memória, lógica e velocidade.</p></div>
+            <div class="card clickable" onclick="navigate('adventure')"><div class="card-icon">◈</div><h3>Mundo de aventuras</h3><p>Explore missões e desbloqueie etapas.</p></div>
+            <div class="card clickable" onclick="navigate('missions')"><div class="card-icon">⚑</div><h3>Missões diárias</h3><p>Complete objetivos e ganhe recompensas.</p></div>
+          </div>
+        </section>
+
+        <section id="page-quiz" class="hidden">
+          <div class="panel">
+            <div class="eyebrow">DESAFIE SEU CONHECIMENTO</div><h2>Quiz infinito</h2><p class="muted">Escolha uma categoria. As perguntas respondidas não voltam até você esgotar o banco daquela categoria.</p>
+            <div id="quizSelect">
+              <div class="grid" id="categoryGrid"></div>
+              <p class="small muted" style="margin-top:15px">O protótipo começa com um banco de perguntas de demonstração. Novas perguntas poderão ser adicionadas ao conteúdo.</p>
+            </div>
+            <div id="quizPlay" class="hidden">
+              <div class="quiz-top"><span id="quizCategory">Categoria</span><span id="quizProgress">Pergunta 1</span><span id="quizDifficulty">Fácil</span></div>
+              <div class="progress"><span id="quizBar"></span></div>
+              <h2 id="questionText" style="line-height:1.35">Pergunta</h2>
+              <div class="answers" id="answerGrid"></div>
+              <div id="quizFeedback" class="feedback hidden"></div>
+              <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:16px"><button class="btn secondary" onclick="endQuiz()">Sair da rodada</button><button class="btn hidden" id="nextQuestion" onclick="nextQuizQuestion()">Próxima pergunta →</button></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="page-games" class="hidden">
+          <div class="section-head"><div><h2>Mini games</h2><p>Desafios rápidos para testar suas habilidades.</p></div></div>
+          <div class="grid" id="gamesGrid"></div>
+        </section>
+
+        <section id="page-adventure" class="hidden">
+          <div class="hero" style="min-height:220px"><div class="hero-content"><div class="eyebrow">MUNDO DE AVENTURAS</div><h1 style="font-size:42px">A jornada <span class="gradient">começa agora.</span></h1><p class="sub">Complete desafios para avançar pelo mapa. Mais mundos serão adicionados nas próximas versões.</p></div></div>
+          <div class="grid" style="margin-top:15px"><div class="card"><div class="card-icon">🌌</div><h3>Estação Inicial</h3><p>Seu ponto de partida. Explore os primeiros desafios.</p><span class="tag">DISPONÍVEL</span></div><div class="card"><div class="card-icon">🏙️</div><h3>Cidade Neon</h3><p>Uma nova região em preparação.</p><span class="tag">EM BREVE</span></div><div class="card"><div class="card-icon">🪐</div><h3>Planeta Prisma</h3><p>Uma aventura para uma próxima atualização.</p><span class="tag">EM BREVE</span></div></div>
+        </section>
+
+        <section id="page-missions" class="hidden">
+          <div class="panel"><div class="eyebrow">OBJETIVOS DO JOGADOR</div><h2>Missões</h2><p class="muted">Complete atividades para receber recompensas.</p><div id="missionList"></div></div>
+        </section>
+
+        <section id="page-store" class="hidden">
+          <div class="panel"><div class="eyebrow">PERSONALIZE SUA EXPERIÊNCIA</div><h2>Loja Play</h2><p class="muted">Use PlayCoins conquistadas jogando para desbloquear itens cosméticos.</p><div id="storeList"></div></div>
+        </section>
+
+        <section id="page-profile" class="hidden">
+          <div class="panel" style="text-align:center"><div class="avatar-preview" id="profileAvatar">🧑‍🚀</div><h2 id="profileName">Jogador</h2><p class="muted" id="profileOutfit">Explorador</p><div class="stats"><div class="stat"><strong id="profileLevel">1</strong><span>NÍVEL</span></div><div class="stat"><strong id="profileXP">0</strong><span>XP</span></div><div class="stat"><strong id="profileCoins">0</strong><span>MOEDAS</span></div><div class="stat"><strong id="profileCorrect">0</strong><span>ACERTOS</span></div></div><div class="progress"><span id="xpBar"></span></div><p class="small muted" id="xpCaption">0 / 100 XP para o próximo nível</p><button class="btn secondary" onclick="editProfile()">Editar personagem</button><button class="btn ghost" onclick="resetProgress()" style="margin-left:7px">Reiniciar progresso</button></div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <div class="footer">MUNDO PLAY 4 · SEU UNIVERSO. SEUS JOGOS. SUAS CONQUISTAS.</div>
+</div>
+<div id="modalRoot"></div><div id="toastRoot"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const categories=["Conhecimentos gerais","Ciências","História","Geografia","Matemática","Português","Esportes","Tecnologia","Animais","Entretenimento","Curiosidades","Mistérios"];
+const icons={"Conhecimentos gerais":"🌐","Ciências":"⚗️","História":"🏛️","Geografia":"🧭","Matemática":"∑","Português":"📚","Esportes":"🏅","Tecnologia":"💻","Animais":"🦊","Entretenimento":"🎬","Curiosidades":"💡","Mistérios":"🔎"};
+const questions=[
+["Conhecimentos gerais","Qual é a capital do Brasil?",["Brasília","Rio de Janeiro","São Paulo","Salvador"],0,"Brasília é a capital federal do Brasil."],
+["Conhecimentos gerais","Quantos dias tem uma semana?",["5","6","7","8"],2,"Uma semana tem sete dias."],
+["Conhecimentos gerais","Qual destes é um meio de comunicação?",["Telefone","Colher","Travesseiro","Janela"],0,"O telefone permite a comunicação entre pessoas."],
+["Conhecimentos gerais","Qual é o maior oceano da Terra?",["Atlântico","Índico","Ártico","Pacífico"],3,"O oceano Pacífico é o maior do planeta."],
+["Ciências","Qual órgão bombeia o sangue pelo corpo?",["Pulmão","Coração","Estômago","Rim"],1,"O coração impulsiona o sangue pelo sistema circulatório."],
+["Ciências","Qual planeta é conhecido como planeta vermelho?",["Vênus","Marte","Saturno","Mercúrio"],1,"Marte tem aparência avermelhada p
